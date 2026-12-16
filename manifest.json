@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "note": "通用高情商职场沟通润色策略（支持在线热更新）",
+  "files": {
+    "skill": "SKILL.md",
+    "voice": "voice.md",
+    "scenarios": "scenarios.md"
+  }
+}
